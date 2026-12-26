@@ -1,4 +1,6 @@
 title: UDP
 description: "notes to self"
+baseurl: "/blogs"
+url: "https://udp-logs.github.io"
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
